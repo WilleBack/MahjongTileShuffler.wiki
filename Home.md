@@ -1,5 +1,7 @@
 Welcome to the MahjongTileShuffler wiki documentation!
 
-Concepts
+## [Concepts](https://github.com/WilleBack/MahjongTileShuffler/wiki/Concepts)
+Stores current and abandoned concepts
 
-Diary
+## [Diary](https://github.com/WilleBack/MahjongTileShuffler/wiki/Diary)
+Contains the production diary for the project
