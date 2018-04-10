@@ -4,3 +4,5 @@ Our current concept solved the construction problems we had before. It simplifie
 
 ## Abandoned
 Our Abandoned concepts, showed in a picture. We decided to not go with this prototype since we realized it comes with series of issues. The issues were more construction ones rather than functionality. We had other concepts to but no prototypes were made of those, we will include pictures of the ideas as well.
+
+![](https://github.com/WilleBack/MahjongTileShuffler/blob/Images/OriginalSketch.png)
