@@ -1,3 +1,13 @@
 # Diary
-
+## 15.03.2018
+The group was formed. Original group had 3 people; Risto, Wille, and Mishelle. Wille had an idea about MahjongTileShuffler, and we made some basic concepts regarding it. Still we decided to take couple of days if other good ideas would emerge. The final decision for the idea was to be locked down somewhere around next week.
+## 20.03.2018
+We locked down the idea. No better ideas came to anybody through the weekend.
+## 21.03.2018
+We got other participant for the group, Ville joined in since he didn't have group. Also Wille attended to the first FabLab Practice group. Other group members were not able to make it. Wille had some discussions with the mentors and got some basic principles on how we should face design.
 ## 28.03.2018
+We Decided to use GitHub as our primary source for the project. Everyone was familiar with GitHub so it felt natural to go with it. Also we made our first prototype for the shuffler. First we thought it will be good as it is, but as expected when the design progress continues to go forward the prototype will evolve too.
+## 03.04.2018
+Mishelle came with information that other group had only two members. She asked if she could join that group since she knew the people. We thought it's the right thing to do since it's very hard to complete this group project with two people. So Mishelle left the group and we were left with 3 people; Risto, Wille, and Ville. This was productive day in many ways, we started to realize the problems in the design progress and brainstormed for couple of hours. We came with new prototye that evolved the next day. We also started doing the mandatory PCB, which we finished the next day.
+## 04.04.2018
+The PCB was finished today, and it evolved series of trials and errors. We should've red the instructions more carefully, but instead we dove head in. All in all we got the PCB done and we thought that the trials and errors helped us understand how PCB board is made. Also our second prototype got done today, the design changed quite a bit, but we all agreed that the current approach will be better and more simplified.
