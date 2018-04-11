@@ -18,3 +18,10 @@ The PCB was finished today, and it evolved series of trials and errors. We shoul
 Today we did design for the plywood boxes with Inkscape. The boxes will be cut with lazercutter, we might have a slight issue with the cutting patterns but we will see that tomorrow when we do the test cutting for the box. We also started to solve the electronic circuit problems we might have in the design.
 
 ![](https://github.com/WilleBack/MahjongTileShuffler/blob/Images/ShufflerBox4.png)
+
+## 12.04.2018
+Basic principle for electronics was made, and we made TinkerCad design for it.
+
+![](https://github.com/WilleBack/MahjongTileShuffler/blob/Images/Electronic%20Circuit%20Design.jpg)
+
+For now that is just a rough image of it. We still have to figure out how we can randomly choose one servo to open and rest to stay closed. Also we need to find a solution for turning the servo only 90 degrees and turning it back to it's starting point.
