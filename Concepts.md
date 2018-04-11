@@ -4,11 +4,27 @@ Our current concept solved the construction problems we had before. It simplifie
 
 ![](https://github.com/WilleBack/MahjongTileShuffler/blob/Images/ServoSketch.png)
 
+Sketch for tiles and servos
+
 ![](https://github.com/WilleBack/MahjongTileShuffler/blob/Images/Current%20design.jpg)
+
+Current design with slight modifications
 
 ![](https://github.com/WilleBack/MahjongTileShuffler/blob/Images/Electronic%20Circuit%20Design.jpg)
 
+Electronic Circuit design for servos
+
 ![](https://github.com/WilleBack/MahjongTileShuffler/blob/Images/ShufflerBox4.png)
+
+blueprints for cutting the boxes
+
+![](https://github.com/WilleBack/MahjongTileShuffler/blob/Images/prototyyppi2.jpg)
+
+Top View of current prototype
+
+![](https://github.com/WilleBack/MahjongTileShuffler/blob/Images/prototyyppi2.2.jpg)
+
+Side View of current prototype
 
 ## Abandoned
 Our Abandoned concepts, showed in a picture. We decided to not go with this prototype since we realized it comes with series of issues. The issues were more construction ones rather than functionality. We had other concepts to but no prototypes were made of those, we will include pictures of the ideas as well.
