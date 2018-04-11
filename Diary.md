@@ -13,3 +13,7 @@ Mishelle came with information that other group had only two members. She asked 
 The PCB was finished today, and it evolved series of trials and errors. We should've red the instructions more carefully, but instead we dove head in. All in all we got the PCB done and we thought that the trials and errors helped us understand how PCB board is made. Also our second prototype got done today, the design changed quite a bit, but we all agreed that the current approach will be better and more simplified.
 
 ![](https://github.com/WilleBack/MahjongTileShuffler/blob/Images/PCBpractice300000.png)
+
+## 11.04.2018
+Today we did design for the plywood boxes with Inkscape. The boxes will be cut with lazercutter, we might have a slight issue with the cutting patterns but we will see that tomorrow when we do the test cutting for the box. We also started to solve the electronic circuit problems we might have in the design.
+
