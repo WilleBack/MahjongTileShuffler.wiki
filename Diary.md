@@ -17,3 +17,4 @@ The PCB was finished today, and it evolved series of trials and errors. We shoul
 ## 11.04.2018
 Today we did design for the plywood boxes with Inkscape. The boxes will be cut with lazercutter, we might have a slight issue with the cutting patterns but we will see that tomorrow when we do the test cutting for the box. We also started to solve the electronic circuit problems we might have in the design.
 
+![](https://github.com/WilleBack/MahjongTileShuffler/blob/Images/ShufflerBox4.png)
