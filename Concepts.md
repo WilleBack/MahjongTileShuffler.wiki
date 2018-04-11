@@ -8,3 +8,5 @@ Our current concept solved the construction problems we had before. It simplifie
 Our Abandoned concepts, showed in a picture. We decided to not go with this prototype since we realized it comes with series of issues. The issues were more construction ones rather than functionality. We had other concepts to but no prototypes were made of those, we will include pictures of the ideas as well.
 
 ![](https://github.com/WilleBack/MahjongTileShuffler/blob/Images/OriginalSketch.png)
+
+In this picture you can see the original idea, which included motorized rails for the tiles to move. The idea was decent but we realised we don't really need move the tiles up and down, so we removed the rails and just made it a slide.
