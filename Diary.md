@@ -35,7 +35,7 @@ For now that is just a rough image of it. We still have to figure out how we can
 ## 25.04.2018
 We managed to almost finish the wooden double box design for the shuffler. There were couple of points in the box we thought that could have a problem (too narrow cutting path for the lazer, and therefore the some parts could come off). We decided to leave the design as it is, since if some parts were to be broken it could be fixed afterwards. We also started to work more on the code and the PCB. Some basic ideas for the PCB was made but it changed almost completely the next week.
 
-## 02.05.2018
+## 02.05.2018 - 04.05.2018
 Ville had to leave to Helsinki for his job. He would continue working on the code from Helsinki. Wille and Risto decided it would be best if both focused finishing different parts of the project. Since Wille had designed the boxes with Inkscape it was natural for him to continue finishing the box and do the lazercutting. Wille cutted the parts today and the box looked good. He decided to assemble it later. Risto started working on the PCB, he made early design today but it was changed quite a lot in the follwing days. The PCB was finished on friday, and Risto took it home for some testing in the weekend.
 
 ## 05.05.2018 - 06.05.2018
